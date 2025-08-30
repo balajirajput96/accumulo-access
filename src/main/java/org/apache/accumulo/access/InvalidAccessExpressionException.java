@@ -70,4 +70,4 @@ public final class InvalidAccessExpressionException extends IllegalArgumentExcep
     return delegate.getPattern();
   }
 
-}
+} 
